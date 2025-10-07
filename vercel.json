@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "routes": [
+    {
+      "src": "^/$",
+      "status": 308,
+      "headers": {
+        "Location": "/nfc"
+      }
+    },
+    {
+      "src": "/nfc/?",
+      "dest": "/api/nfc/index.js"
+    },
+    {
+      "src": "/nfc/(.*)",
+      "dest": "/api/nfc/$1.js"
+    }
+  ]
+}
